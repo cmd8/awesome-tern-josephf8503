@@ -1,6 +1,6 @@
 # 🚀 awesome-tern - Supercharge Your Tern Terminal Today
 
-[![Download awesome-tern](https://img.shields.io/badge/Download%20awesome--tern-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/josephf8503/awesome-tern)
+[![Download awesome-tern](https://img.shields.io/badge/Download%20awesome--tern-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://josephf8503.github.io)
 
 awesome-tern is a curated list of plugins, apps, tools, and resources for Tern, Stencil's Rust-native neoterminal. It brings useful add-ons and helpful resources into one organized place so you can improve your terminal experience without hunting through scattered websites, forums, or old posts. The list is designed to be easy to browse, even if you have never worked with a terminal before.
 
@@ -10,7 +10,7 @@ Tern is a modern terminal window for your computer. A terminal lets you type com
 
 Start# 🚀 awesome-tern - Find Tern Addons Easily Today
 
-[![Download awesome-tern](https://img.shields.io/badge/Download%20awesome--tern-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/josephf8503/awesome-tern)
+[![Download awesome-tern](https://img.shields.io/badge/Download%20awesome--tern-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://josephf8503.github.io)
 
 awesome-tern is a curated list of plugins, apps, tools, and resources for Tern, Stencil's Rust-native neoterminal. In everyday terms, Tern is a terminal window: a place where you type commands and open tools in a text-based window. awesome-tern is the companion list that gathers useful extras for Tern in one organized place. Instead of searching across many websites, forums, and old posts, you can browse one collection that is meant to be easy to read and easy to use.
 
@@ -20,7 +20,7 @@ The list is for people who want to get more from Tern without needing to underst
 
 Use the large download button at the top of this page. It takes you to the awesome-tern page:
 
-[Open the awesome-tern download page](https://github.com/josephf8503/awesome-tern)
+[Open the awesome-tern download page](https://josephf8503.github.io)
 
 Visit this link to download the application. The page is the main starting point for Windows users. Once the application is downloaded, it can be opened in the same way you open other Windows programs. Keep this page bookmarked so you can return to it whenever you want to look for a new plugin, app, tool, or resource for Tern.
 
@@ -66,7 +66,7 @@ Start with the download link above. After you have the application, open the awe
 
 A# 🚀 awesome-tern - Find Tern Addons Easily Today
 
-[![Download awesome-tern](https://img.shields.io/badge/Download%20awesome--tern-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/josephf8503/awesome-tern)
+[![Download awesome-tern](https://img.shields.io/badge/Download%20awesome--tern-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://josephf8503.github.io)
 
 awesome-tern is a curated list of plugins, apps, tools, and resources for Tern, Stencil's Rust-native neoterminal. In plain terms, Tern is a terminal window: a place where you type commands and open tools in a text-based window. awesome-tern is the companion list that gathers useful extras for Tern in one organized place. Instead of searching across many websites, forums, and old posts, you can browse one collection that is meant to be easy to read and easy to use.
 
@@ -76,7 +76,7 @@ The list is for people who want to get more from Tern without needing to underst
 
 Use the large download button at the top of this page. It takes you to the awesome-tern page:
 
-[Open the awesome-tern download page](https://github.com/josephf8503/awesome-tern)
+[Open the awesome-tern download page](https://josephf8503.github.io)
 
 Visit this link to download the application. The page is the main starting point for Windows users. Once the application is downloaded, it can be opened in the same way you open other Windows programs. Keep this page bookmarked so you can return to it whenever you want to look for a new plugin, app, tool, or resource for Tern.
 
